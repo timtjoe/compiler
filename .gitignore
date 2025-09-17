@@ -53,3 +53,19 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Coverage files
+*.gcov
+
+#visual studio files
+.vs/
+*.vcxproj*
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.cache
+*.ilk
+*.log
+*.tlog
